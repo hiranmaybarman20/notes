@@ -1,0 +1,2307 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <title>WBPSC Clerkship Full Mock Test (Q1-Q100)</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&amp;family=Inter:wght@400;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { margin: 0; padding: 0; background: #0a2e1d; font-family: 'Inter', 'Noto Sans Bengali', sans-serif; }
+    .slide-container {
+      width: 1280px;
+      height: 720px;
+      margin: 0 auto;
+      overflow: hidden;
+      box-sizing: border-box;
+      background: #0d3b26;
+      color: #f0fdf4;
+      display: flex;
+      flex-direction: column;
+    }
+    .header-bar {
+      height: 54px;
+      padding: 0 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(251, 191, 36, 0.3);
+      background: #09291a;
+      flex-shrink: 0;
+    }
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 18px;
+      color: #ffffff;
+    }
+    .brand-badge {
+      background: #1d4ed8;
+      color: #ffffff;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+    .section-tag {
+      font-size: 15px;
+      font-weight: 600;
+      color: #a7f3d0;
+    }
+    .main-split {
+      flex-grow: 1;
+      display: flex;
+      overflow: hidden;
+    }
+    .left-blank {
+      width: 50%;
+      padding: 24px 32px;
+      border-right: 2px dashed rgba(251, 191, 36, 0.45);
+      display: flex;
+      flex-direction: column;
+    }
+    .right-content {
+      width: 50%;
+      padding: 24px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 14px;
+    }
+    .q-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 4px;
+    }
+    .q-num {
+      background: #fbbf24;
+      color: #09291a;
+      font-weight: 800;
+      font-size: 20px;
+      padding: 4px 14px;
+      border-radius: 8px;
+    }
+    .q-en {
+      font-size: 19px;
+      font-weight: 600;
+      color: #fef08a;
+      line-height: 1.38;
+    }
+    .q-bn {
+      font-family: 'Noto Sans Bengali', 'Inter', sans-serif;
+      font-size: 19px;
+      font-weight: 600;
+      color: #ffffff;
+      line-height: 1.45;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+    .options-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 4px;
+    }
+    .opt-box {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-size: 18px;
+      color: #f8fafc;
+      line-height: 1.3;
+    }
+    .footer-bar {
+      height: 44px;
+      padding: 0 32px;
+      background: #072215;
+      border-top: 1px solid rgba(251, 191, 36, 0.3);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 15px;
+      font-weight: 600;
+      color: #fde68a;
+      flex-shrink: 0;
+    }
+    math { display: math; }
+  </style>
+<style>.lms-source-label {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: #e0e0e0;
+    color: #333;
+    border-radius: 10px;
+    padding: 4px 4px;
+    font-family: sans-serif;
+    font-size: 10px;
+    pointer-events: none;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+</style><style>.lms-source-label {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: #e0e0e0;
+    color: #333;
+    border-radius: 10px;
+    padding: 4px 4px;
+    font-family: sans-serif;
+    font-size: 10px;
+    pointer-events: none;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+</style><style>/* The container that fills available space and centers the slide. */
+#slideshow-holder {
+    flex-grow: 1;
+    width: 100%;
+    padding: 0.25rem 1rem;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    min-height: 0;
+    overflow: hidden;
+}
+
+/* UI controls should not be text-selectable. */
+#nav-controls.select-none,
+#theme-toggle.select-none {
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* The slide canvas, scaled via CSS zoom to fit available space. */
+#slideshow-wrapper {
+    width: 1280px;
+    height: 720px;
+    position: relative;
+    flex-shrink: 0;
+    border-radius: 0.5rem;
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+    overflow: hidden;
+}
+
+/* Update slide container styles */
+.slide-container {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* Make the active slide visible */
+.slide-container.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+</style><script src="https://cdn.tailwindcss.com/3.4.17"></script><script>tailwind.config = {
+  darkMode: 'class',
+  corePlugins: {
+    preflight: false,
+  },
+};
+</script></head>
+<body class="bg-white dark:bg-[#1f1f1f] flex flex-col h-screen transition-colors duration-300 gap-3">
+
+  <!-- Slide 1: Cover Slide -->
+  
+
+  <!-- ================= SECTION A: GENERAL ENGLISH (Q.1 – Q.30) ================= -->
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  <!-- ================= SECTION B: ARITHMETIC / গণিত (Q.31 – Q.60 from Math Marathon PPT) ================= -->
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  <!-- ================= SECTION C: GK, GS & CURRENT AFFAIRS (Q.61 – Q.100) ================= -->
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+<div id="nav-controls" class="select-none flex-shrink-0 w-full flex items-center justify-between py-2 px-8">
+    <div class="inline-flex items-center h-9 bg-[#FAF9F9] dark:bg-gray-800 rounded-[48px] p-1 gap-3 overflow-hidden">
+        <button id="prev-slide" class="flex items-center justify-center h-8 w-8 text-black dark:text-gray-200 disabled:opacity-30 disabled:cursor-not-allowed border-none bg-transparent p-0 leading-[0] cursor-pointer transition-colors overflow-hidden">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path></svg>
+        </button>
+        <span id="slide-counter" data-format="compact" class="font-normal text-black dark:text-gray-200 tabular-nums select-none" style="font-size:15px;line-height:20px;"></span>
+        <button id="next-slide" class="flex items-center justify-center h-8 w-8 text-black dark:text-gray-200 disabled:opacity-30 disabled:cursor-not-allowed border-none bg-transparent p-0 leading-[0] cursor-pointer transition-colors overflow-hidden">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+        </button>
+    </div>
+    <button id="theme-toggle" class="select-none bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm p-2 rounded-full shadow-md text-gray-700 dark:text-gray-300 hover:text-black dark:hover:text-white transition-all duration-300 z-20 border-none leading-[0] cursor-pointer">
+        <svg id="theme-toggle-dark-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+        <svg id="theme-toggle-light-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 -960 960 960"><path d="M480-280q-83 0-141.5-58.5T280-480q0-83 58.5-141.5T480-680q83 0 141.5 58.5T680-480q0 83-58.5 141.5T480-280ZM200-440H40v-80h160v80Zm720 0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0 720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55 101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97 101-59-57Z"></path></svg>
+    </button>
+</div>
+
+<div id="slideshow-holder"><div id="slideshow-wrapper"><div class="slide-container" id="slide1" style="background:#09291a; justify-content:space-between;">
+    <div style="flex-grow:1; display:flex; align-items:center; justify-content:center; padding:16px 24px 0 24px; overflow:hidden;">
+      <img src="https://lh3.googleusercontent.com/gg-dl/AHlF8ZdN-vApPkKjtUDRHR7GJvRIQShcgIt6jHCwRnBusiNOSCeXFvFCZlr1ZJz2cMdv91T5U5LwxFJgv0NZWrIN50eMG78u8w-8khh8XPmby8OmzZarLR_XDeBnKmMwNl-_TXa1BK6EZ03o2vYR_UKDMf3DjGjcQJV3qVVSHw5kSdVifVze3A=s0" alt="DYUTI INSTITUTE Last Minute Marathon Clerkship Banner" style="width:100%; height:100%; object-fit:contain;">
+    </div>
+    <div class="footer-bar">
+      <span contenteditable="true"><i class="fa-solid fa-graduation-cap"></i> DYUTI INSTITUTE</span>
+      <span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span>
+    </div>
+  </div><div class="slide-container" id="slide2">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.1</span></div>
+        <p class="q-en" contenteditable="true">Fill in the blanks with suitable articles:<br>He is ________ honourable man and ________ European by birth.</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) a, an</div>
+          <div class="opt-box" contenteditable="true">(B) an, a</div>
+          <div class="opt-box" contenteditable="true">(C) an, an</div>
+          <div class="opt-box" contenteditable="true">(D) a, a</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide3">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.2</span></div>
+        <p class="q-en" contenteditable="true">Spot the error in the sentence:<br>(A) He is one of those writers who has / (B) won the hearts / (C) of millions of readers. / (D) No error</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) He is one of those writers who has</div>
+          <div class="opt-box" contenteditable="true">(B) won the hearts</div>
+          <div class="opt-box" contenteditable="true">(C) of millions of readers</div>
+          <div class="opt-box" contenteditable="true">(D) No error</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide4">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.3</span></div>
+        <p class="q-en" contenteditable="true">Fill in the blank:<br>Hardly ________ the room when the lights went out.</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) had he entered</div>
+          <div class="opt-box" contenteditable="true">(B) he entered</div>
+          <div class="opt-box" contenteditable="true">(C) did he enter</div>
+          <div class="opt-box" contenteditable="true">(D) he had entered</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide5">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.4</span></div>
+        <p class="q-en" contenteditable="true">The idiom &#39;To bell the cat&#39; means:</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) to settle a dispute peacefully</div>
+          <div class="opt-box" contenteditable="true">(B) to be cruel to animals</div>
+          <div class="opt-box" contenteditable="true">(C) to make a loud noise</div>
+          <div class="opt-box" contenteditable="true">(D) to undertake a dangerous task for others</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide6">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.5</span></div>
+        <p class="q-en" contenteditable="true">Fill in the blank with the correct preposition:<br>The new policy is fraught ________ serious risks.</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) in</div>
+          <div class="opt-box" contenteditable="true">(B) by</div>
+          <div class="opt-box" contenteditable="true">(C) of</div>
+          <div class="opt-box" contenteditable="true">(D) with</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide7">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.6</span></div>
+        <p class="q-en" contenteditable="true">One-word substitution:<br>A person who is indifferent to pleasure and pain</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Cynic</div>
+          <div class="opt-box" contenteditable="true">(B) Hedonist</div>
+          <div class="opt-box" contenteditable="true">(C) Ascetic</div>
+          <div class="opt-box" contenteditable="true">(D) Stoic</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide8">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.7</span></div>
+        <p class="q-en" contenteditable="true">Choose the correct meaning of the underlined phrasal verb:<br>Please do not run down your colleagues in public.</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) exhaust</div>
+          <div class="opt-box" contenteditable="true">(B) criticise unfairly</div>
+          <div class="opt-box" contenteditable="true">(C) chase</div>
+          <div class="opt-box" contenteditable="true">(D) hit with a vehicle</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide9">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.8</span></div>
+        <p class="q-en" contenteditable="true">The plural form of &#39;Passer-by&#39; is:</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Passer-bys</div>
+          <div class="opt-box" contenteditable="true">(B) Passers-by</div>
+          <div class="opt-box" contenteditable="true">(C) Passers-bys</div>
+          <div class="opt-box" contenteditable="true">(D) Passer-by</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide10">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.9</span></div>
+        <p class="q-en" contenteditable="true">Transform using &#39;As soon as&#39;:<br>No sooner did he see the police than he ran away.</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) As soon as the police saw him, he ran away.</div>
+          <div class="opt-box" contenteditable="true">(B) As soon as he saw the police, he ran away.</div>
+          <div class="opt-box" contenteditable="true">(C) As soon as he had ran away, he saw the police.</div>
+          <div class="opt-box" contenteditable="true">(D) As soon as he sees the police, he ran away.</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide11">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.10</span></div>
+        <p class="q-en" contenteditable="true">Choose the correct question tag:<br>Let&#39;s go for a walk, ________?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) shall we</div>
+          <div class="opt-box" contenteditable="true">(B) will you</div>
+          <div class="opt-box" contenteditable="true">(C) don&#39;t we</div>
+          <div class="opt-box" contenteditable="true">(D) won&#39;t we</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide12">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.11</span></div>
+        <p class="q-en" contenteditable="true">Choose the correct collective noun:<br>A ________ of crows</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) parliament</div>
+          <div class="opt-box" contenteditable="true">(B) murder</div>
+          <div class="opt-box" contenteditable="true">(C) pride</div>
+          <div class="opt-box" contenteditable="true">(D) gaggle</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide13">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.12</span></div>
+        <p class="q-en" contenteditable="true">The feminine gender of &#39;Stag&#39; is:</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Ewe</div>
+          <div class="opt-box" contenteditable="true">(B) Vixen</div>
+          <div class="opt-box" contenteditable="true">(C) Hind</div>
+          <div class="opt-box" contenteditable="true">(D) Mare</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide14">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.13</span></div>
+        <p class="q-en" contenteditable="true">Spot the error in the sentence:<br>(A) Neither the manager nor his assistants / (B) was present / (C) at the meeting yesterday. / (D) No error</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Neither the manager nor his assistants</div>
+          <div class="opt-box" contenteditable="true">(B) was present</div>
+          <div class="opt-box" contenteditable="true">(C) at the meeting yesterday</div>
+          <div class="opt-box" contenteditable="true">(D) No error</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide15">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.14</span></div>
+        <p class="q-en" contenteditable="true">One-word substitution:<br>The study of the origin and history of words</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Etymology</div>
+          <div class="opt-box" contenteditable="true">(B) Lexicography</div>
+          <div class="opt-box" contenteditable="true">(C) Philology</div>
+          <div class="opt-box" contenteditable="true">(D) Entomology</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide16">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.15</span></div>
+        <p class="q-en" contenteditable="true">Fill in the blank:<br>It is high time we ________ the matter seriously.</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) took</div>
+          <div class="opt-box" contenteditable="true">(B) have taken</div>
+          <div class="opt-box" contenteditable="true">(C) take</div>
+          <div class="opt-box" contenteditable="true">(D) had taken</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide17">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.16</span></div>
+        <p class="q-en" contenteditable="true">Fill in the blank with the correct tense:<br>By the time you arrive, we ________ dinner.</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) had finished</div>
+          <div class="opt-box" contenteditable="true">(B) shall be finishing</div>
+          <div class="opt-box" contenteditable="true">(C) will finish</div>
+          <div class="opt-box" contenteditable="true">(D) will have finished</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide18">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.17</span></div>
+        <p class="q-en" contenteditable="true">Choose the correctly spelt word:</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Mischievous</div>
+          <div class="opt-box" contenteditable="true">(B) Mischievious</div>
+          <div class="opt-box" contenteditable="true">(C) Mischevious</div>
+          <div class="opt-box" contenteditable="true">(D) Mischivous</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide19">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.18</span></div>
+        <p class="q-en" contenteditable="true">Change the voice:<br>Who taught you English?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) English was taught to you by whom?</div>
+          <div class="opt-box" contenteditable="true">(B) By whom you were taught English?</div>
+          <div class="opt-box" contenteditable="true">(C) By whom were you taught English?</div>
+          <div class="opt-box" contenteditable="true">(D) Whom were you taught English by?</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide20">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.19</span></div>
+        <p class="q-en" contenteditable="true">Change into indirect speech:<br>He said to me, &#34;Have you finished your work?&#34;</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) He told me that had I finished my work.</div>
+          <div class="opt-box" contenteditable="true">(B) He asked me whether I have finished my work.</div>
+          <div class="opt-box" contenteditable="true">(C) He asked me if I had finished his work.</div>
+          <div class="opt-box" contenteditable="true">(D) He asked me if I had finished my work.</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide21">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.20</span></div>
+        <p class="q-en" contenteditable="true">An antonym of the word &#39;Ephemeral&#39; is:</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Fleeting</div>
+          <div class="opt-box" contenteditable="true">(B) Transient</div>
+          <div class="opt-box" contenteditable="true">(C) Evanescent</div>
+          <div class="opt-box" contenteditable="true">(D) Perpetual</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide22">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.21</span></div>
+        <p class="q-en" contenteditable="true">The idiom &#39;To burn the midnight oil&#39; means:</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) to celebrate till late night</div>
+          <div class="opt-box" contenteditable="true">(B) to waste resources</div>
+          <div class="opt-box" contenteditable="true">(C) to set something on fire</div>
+          <div class="opt-box" contenteditable="true">(D) to work or study late into the night</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide23">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.22</span></div>
+        <p class="q-en" contenteditable="true">One-word substitution:<br>A government by the wealthy</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Autocracy</div>
+          <div class="opt-box" contenteditable="true">(B) Aristocracy</div>
+          <div class="opt-box" contenteditable="true">(C) Plutocracy</div>
+          <div class="opt-box" contenteditable="true">(D) Oligarchy</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide24">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.23</span></div>
+        <p class="q-en" contenteditable="true">Fill in the blank with the correct preposition:<br>He was charged ________ murder.</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) with</div>
+          <div class="opt-box" contenteditable="true">(B) by</div>
+          <div class="opt-box" contenteditable="true">(C) of</div>
+          <div class="opt-box" contenteditable="true">(D) for</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide25">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.24</span></div>
+        <p class="q-en" contenteditable="true">Fill in the blank:<br>If I ________ a bird, I would fly to you.</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) am</div>
+          <div class="opt-box" contenteditable="true">(B) was</div>
+          <div class="opt-box" contenteditable="true">(C) were</div>
+          <div class="opt-box" contenteditable="true">(D) had been</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide26">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.25</span></div>
+        <p class="q-en" contenteditable="true">Choose the correct meaning of the underlined phrasal verb:<br>The fire brigade managed to put out the fire.</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) spread</div>
+          <div class="opt-box" contenteditable="true">(B) report</div>
+          <div class="opt-box" contenteditable="true">(C) extinguish</div>
+          <div class="opt-box" contenteditable="true">(D) ignite</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide27">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.26</span></div>
+        <p class="q-en" contenteditable="true">Change the voice:<br>Open the door.</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) The door be opened.</div>
+          <div class="opt-box" contenteditable="true">(B) Let the door be opened.</div>
+          <div class="opt-box" contenteditable="true">(C) The door should open.</div>
+          <div class="opt-box" contenteditable="true">(D) Let the door is opened.</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide28">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.27</span></div>
+        <p class="q-en" contenteditable="true">The plural form of &#39;Analysis&#39; is:</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Analysi</div>
+          <div class="opt-box" contenteditable="true">(B) Analysis</div>
+          <div class="opt-box" contenteditable="true">(C) Analyses</div>
+          <div class="opt-box" contenteditable="true">(D) Analysises</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide29">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.28</span></div>
+        <p class="q-en" contenteditable="true">Fill in the blank with the correct preposition:<br>The old man died ________ cholera.</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) from</div>
+          <div class="opt-box" contenteditable="true">(B) with</div>
+          <div class="opt-box" contenteditable="true">(C) of</div>
+          <div class="opt-box" contenteditable="true">(D) by</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide30">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.29</span></div>
+        <p class="q-en" contenteditable="true">An antonym of the word &#39;Garrulous&#39; is:</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Loquacious</div>
+          <div class="opt-box" contenteditable="true">(B) Taciturn</div>
+          <div class="opt-box" contenteditable="true">(C) Voluble</div>
+          <div class="opt-box" contenteditable="true">(D) Talkative</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide31">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION A: GENERAL ENGLISH</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.30</span></div>
+        <p class="q-en" contenteditable="true">Choose the correct meaning of the underlined phrasal verb:<br>The match was called off due to heavy rain.</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) shortened</div>
+          <div class="opt-box" contenteditable="true">(B) announced</div>
+          <div class="opt-box" contenteditable="true">(C) postponed</div>
+          <div class="opt-box" contenteditable="true">(D) cancelled</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide32">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.31</span></div>
+        <p class="q-en" contenteditable="true">A six-digit number is formed by writing a three-digit number twice (for example, 256256 or 678678). Every such number is always divisible by</p>
+        <p class="q-bn" contenteditable="true">যে কোনো তিন অঙ্কের সংখ্যাকে পরপর দুবার লিখে ছয় অঙ্কের সংখ্যা তৈরি করা হল (যেমন 256256 বা 678678)। এমন প্রতিটি সংখ্যা সর্বদা বিভাজ্য হবে</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 7 only / কেবল 7 দ্বারা</div>
+          <div class="opt-box" contenteditable="true">(B) 11 only / কেবল 11 দ্বারা</div>
+          <div class="opt-box" contenteditable="true">(C) 13 only / কেবল 13 দ্বারা</div>
+          <div class="opt-box" contenteditable="true">(D) each of 7, 11 and 13 / 7, 11 ও 13 — প্রত্যেকটি দ্বারা</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide33">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.32</span></div>
+        <p class="q-en" contenteditable="true">A hemisphere and a right circular cone stand on equal bases. If their heights are also equal, the ratio of their volumes (hemisphere : cone) is</p>
+        <p class="q-bn" contenteditable="true">একটি অর্ধগোলক ও একটি লম্ব বৃত্তাকার শঙ্কু সমান ভূমির উপর অবস্থিত। তাদের উচ্চতাও সমান হলে, আয়তনের অনুপাত (অর্ধগোলক : শঙ্কু) কত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 1 : 1</div>
+          <div class="opt-box" contenteditable="true">(B) 1 : 2</div>
+          <div class="opt-box" contenteditable="true">(C) 3 : 1</div>
+          <div class="opt-box" contenteditable="true">(D) 2 : 1</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide34">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.33</span></div>
+        <p class="q-en" contenteditable="true">The unit digit of 1! + 2! + 3! + … + 100! is</p>
+        <p class="q-bn" contenteditable="true">1! + 2! + 3! + … + 100!-এর একক স্থানীয় অঙ্ক কত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 0</div>
+          <div class="opt-box" contenteditable="true">(B) 9</div>
+          <div class="opt-box" contenteditable="true">(C) 7</div>
+          <div class="opt-box" contenteditable="true">(D) 3</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide35">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.34</span></div>
+        <p class="q-en" contenteditable="true">Two trains start at the same time from stations A and B towards each other. After meeting, they take 4 hours and 9 hours respectively to reach B and A. The ratio of their speeds is</p>
+        <p class="q-bn" contenteditable="true">দুটি ট্রেন একই সময়ে A ও B স্টেশন থেকে পরস্পরের দিকে যাত্রা শুরু করে। মিলিত হওয়ার পর B ও A-তে পৌঁছাতে তারা যথাক্রমে 4 ঘণ্টা ও 9 ঘণ্টা সময় নেয়। তাদের গতিবেগের অনুপাত কত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 2 : 3</div>
+          <div class="opt-box" contenteditable="true">(B) 3 : 2</div>
+          <div class="opt-box" contenteditable="true">(C) 4 : 9</div>
+          <div class="opt-box" contenteditable="true">(D) 9 : 4</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide36">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.35</span></div>
+        <p class="q-en" contenteditable="true">In a class, 40% of the students are girls. If 25% of the boys and 50% of the girls passed an examination, what percentage of the students of the class failed?</p>
+        <p class="q-bn" contenteditable="true">একটি শ্রেণির 40% শিক্ষার্থী ছাত্রী। 25% ছাত্র ও 50% ছাত্রী একটি পরীক্ষায় পাস করলে, শ্রেণির কত শতাংশ শিক্ষার্থী অকৃতকার্য হয়েছে?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 35%</div>
+          <div class="opt-box" contenteditable="true">(B) 55%</div>
+          <div class="opt-box" contenteditable="true">(C) 60%</div>
+          <div class="opt-box" contenteditable="true">(D) 65%</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide37">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.36</span></div>
+        <p class="q-en" contenteditable="true">The total number of divisors (factors) of 360 is</p>
+        <p class="q-bn" contenteditable="true">360-এর মোট উৎপাদক (ভাজক) সংখ্যা কত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 18</div>
+          <div class="opt-box" contenteditable="true">(B) 20</div>
+          <div class="opt-box" contenteditable="true">(C) 24</div>
+          <div class="opt-box" contenteditable="true">(D) 30</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide38">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.37</span></div>
+        <p class="q-en" contenteditable="true">A sum of money doubles itself in 5 years at compound interest. In how many years will it become 8 times itself?</p>
+        <p class="q-bn" contenteditable="true">চক্রবৃদ্ধি সুদে কিছু টাকা 5 বছরে দ্বিগুণ হয়। কত বছরে তা 8 গুণ হবে?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 10 years / 10 বছর</div>
+          <div class="opt-box" contenteditable="true">(B) 15 years / 15 বছর</div>
+          <div class="opt-box" contenteditable="true">(C) 20 years / 20 বছর</div>
+          <div class="opt-box" contenteditable="true">(D) 40 years / 40 বছর</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide39">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.38</span></div>
+        <p class="q-en" contenteditable="true">The average of five consecutive even numbers is 36. The product of the smallest and the largest of these numbers is</p>
+        <p class="q-bn" contenteditable="true">পাঁচটি ক্রমিক জোড় সংখ্যার গড় 36। এদের মধ্যে ক্ষুদ্রতম ও বৃহত্তম সংখ্যার গুণফল কত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 1280</div>
+          <div class="opt-box" contenteditable="true">(B) 1290</div>
+          <div class="opt-box" contenteditable="true">(C) 1296</div>
+          <div class="opt-box" contenteditable="true">(D) 1300</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide40">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.39</span></div>
+        <p class="q-en" contenteditable="true">Each exterior angle of a regular polygon is 24°. The number of sides of the polygon is</p>
+        <p class="q-bn" contenteditable="true">একটি সুষম বহুভুজের প্রতিটি বহিঃস্থ কোণ 24°। বহুভুজটির বাহুসংখ্যা কত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 10</div>
+          <div class="opt-box" contenteditable="true">(B) 12</div>
+          <div class="opt-box" contenteditable="true">(C) 15</div>
+          <div class="opt-box" contenteditable="true">(D) 18</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide41">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.40</span></div>
+        <p class="q-en" contenteditable="true">A clock gains 5 minutes every hour. It is set right at 6 a.m. What is the correct time when the clock shows 6 p.m. on the same day?</p>
+        <p class="q-bn" contenteditable="true">একটি ঘড়ি প্রতি ঘণ্টায় 5 মিনিট এগিয়ে যায়। সকাল 6টায় ঘড়িটি সঠিক সময়ে মেলানো হল। একই দিনে ঘড়িতে যখন সন্ধ্যা 6টা দেখাবে, তখন সঠিক সময় কত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 5 : 04 <math><mfrac><mn>8</mn><mn>13</mn></mfrac></math> p.m. / বিকেল 5টা 4 <math><mfrac><mn>8</mn><mn>13</mn></mfrac></math> মিনিট</div>
+          <div class="opt-box" contenteditable="true">(B) 5 : 00 p.m. / বিকেল 5টা</div>
+          <div class="opt-box" contenteditable="true">(C) 5 : 05 p.m. / বিকেল 5টা 5 মিনিট</div>
+          <div class="opt-box" contenteditable="true">(D) 4 : 55 p.m. / বিকেল 4টা 55 মিনিট</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide42">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.41</span></div>
+        <p class="q-en" contenteditable="true">A&#39;s income is 20% more than B&#39;s income, and B&#39;s income is 25% less than C&#39;s income. A&#39;s income is what per cent of C&#39;s income?</p>
+        <p class="q-bn" contenteditable="true">A-এর আয় B-এর আয়ের থেকে 20% বেশি এবং B-এর আয় C-এর আয়ের থেকে 25% কম। A-এর আয় C-এর আয়ের কত শতাংশ?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 85%</div>
+          <div class="opt-box" contenteditable="true">(B) 90%</div>
+          <div class="opt-box" contenteditable="true">(C) 95%</div>
+          <div class="opt-box" contenteditable="true">(D) 105%</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide43">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.42</span></div>
+        <p class="q-en" contenteditable="true">What is the remainder when <math><msup><mn>2</mn><mn>100</mn></msup></math> is divided by 7?</p>
+        <p class="q-bn" contenteditable="true"><math><msup><mn>2</mn><mn>100</mn></msup></math>-কে 7 দিয়ে ভাগ করলে ভাগশেষ কত হবে?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 1</div>
+          <div class="opt-box" contenteditable="true">(B) 4</div>
+          <div class="opt-box" contenteditable="true">(C) 6</div>
+          <div class="opt-box" contenteditable="true">(D) 2</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide44">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.43</span></div>
+        <p class="q-en" contenteditable="true">A thief is spotted by a policeman from a distance of 200 m. The thief runs at 10 km/hr and the policeman chases him at 12 km/hr. How far will the thief have run before he is caught?</p>
+        <p class="q-bn" contenteditable="true">একজন পুলিশ 200 মিটার দূর থেকে এক চোরকে দেখতে পান। চোর ঘণ্টায় 10 কিমি বেগে দৌড়ায় এবং পুলিশ ঘণ্টায় 12 কিমি বেগে তাকে ধাওয়া করেন। ধরা পড়ার আগে চোর কত দূর দৌড়াবে?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 600 m / 600 মি.</div>
+          <div class="opt-box" contenteditable="true">(B) 800 m / 800 মি.</div>
+          <div class="opt-box" contenteditable="true">(C) 1 km / 1 কিমি</div>
+          <div class="opt-box" contenteditable="true">(D) 1.2 km / 1.2 কিমি</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide45">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.44</span></div>
+        <p class="q-en" contenteditable="true">Which one of the following was NOT a feature of the Indus Valley (Harappan) Civilisation?</p>
+        <p class="q-bn" contenteditable="true">নিচের কোনটি সিন্ধু (হরপ্পা) সভ্যতার বৈশিষ্ট্য ছিল না?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Use of seals / সিলমোহরের ব্যবহার</div>
+          <div class="opt-box" contenteditable="true">(B) Grid-pattern town planning / গ্রিড-পদ্ধতিতে নগর পরিকল্পনা</div>
+          <div class="opt-box" contenteditable="true">(C) Use of iron tools / লোহার হাতিয়ারের ব্যবহার</div>
+          <div class="opt-box" contenteditable="true">(D) Covered drainage system / ঢাকা নিকাশি ব্যবস্থা</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide46">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.45</span></div>
+        <p class="q-en" contenteditable="true">A dishonest dealer sells his goods at 10% loss on cost price but uses a weight that is 20% less than the true weight. His overall gain or loss per cent is</p>
+        <p class="q-bn" contenteditable="true">একজন অসৎ বিক্রেতা ক্রয়মূল্যের উপর 10% ক্ষতিতে জিনিস বিক্রি করেন, কিন্তু প্রকৃত ওজনের চেয়ে 20% কম ওজন ব্যবহার করেন। তাঁর সামগ্রিক শতকরা লাভ বা ক্ষতি কত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 12.5% gain / 12.5% লাভ</div>
+          <div class="opt-box" contenteditable="true">(B) 10% gain / 10% লাভ</div>
+          <div class="opt-box" contenteditable="true">(C) 8% loss / 8% ক্ষতি</div>
+          <div class="opt-box" contenteditable="true">(D) 12.5% loss / 12.5% ক্ষতি</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide47">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.46</span></div>
+        <p class="q-en" contenteditable="true">A shopkeeper offers &#39;Buy 3, Get 1 Free&#39; and, in addition, a 10% discount on the marked price of the articles paid for. The effective discount on the marked price of all the articles is</p>
+        <p class="q-bn" contenteditable="true">একজন দোকানদার &#39;তিনটি কিনলে একটি বিনামূল্যে&#39; অফার দেন এবং তার উপর যেগুলির দাম দেওয়া হয় সেগুলির ধার্য দামে আরও 10% ছাড় দেন। সব জিনিসের ধার্য দামের উপর কার্যকর ছাড় কত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 25%</div>
+          <div class="opt-box" contenteditable="true">(B) 30%</div>
+          <div class="opt-box" contenteditable="true">(C) 31.5%</div>
+          <div class="opt-box" contenteditable="true">(D) 32.5%</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide48">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.47</span></div>
+        <p class="q-en" contenteditable="true">The incomes of A and B are in the ratio 3 : 2 and their expenditures are in the ratio 5 : 3. If each of them saves ₹ 1,000, A&#39;s income is</p>
+        <p class="q-bn" contenteditable="true">A ও B-এর আয়ের অনুপাত 3 : 2 এবং ব্যয়ের অনুপাত 5 : 3। প্রত্যেকে 1,000 টাকা সঞ্চয় করলে A-এর আয় কত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) ₹ 4,000 / 4,000 টাকা</div>
+          <div class="opt-box" contenteditable="true">(B) ₹ 5,000 / 5,000 টাকা</div>
+          <div class="opt-box" contenteditable="true">(C) ₹ 6,000 / 6,000 টাকা</div>
+          <div class="opt-box" contenteditable="true">(D) ₹ 8,000 / 8,000 টাকা</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide49">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.48</span></div>
+        <p class="q-en" contenteditable="true">Two vessels contain milk and water in the ratios 3 : 1 and 5 : 3 respectively. In what ratio should the mixtures of the two vessels be mixed to get a new mixture containing milk and water in the ratio 2 : 1?</p>
+        <p class="q-bn" contenteditable="true">দুটি পাত্রে দুধ ও জলের অনুপাত যথাক্রমে 3 : 1 এবং 5 : 3। দুটি পাত্রের মিশ্রণ কী অনুপাতে মেশালে নতুন মিশ্রণে দুধ ও জলের অনুপাত 2 : 1 হবে?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 1 : 2</div>
+          <div class="opt-box" contenteditable="true">(B) 2 : 1</div>
+          <div class="opt-box" contenteditable="true">(C) 2 : 3</div>
+          <div class="opt-box" contenteditable="true">(D) 3 : 2</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide50">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.49</span></div>
+        <p class="q-en" contenteditable="true">A car covers the first one-third of a distance at 10 km/hr, the next one-third at 20 km/hr and the last one-third at 60 km/hr. Its average speed for the whole journey is</p>
+        <p class="q-bn" contenteditable="true">একটি গাড়ি মোট দূরত্বের প্রথম এক-তৃতীয়াংশ 10 কিমি/ঘণ্টা, পরের এক-তৃতীয়াংশ 20 কিমি/ঘণ্টা এবং শেষ এক-তৃতীয়াংশ 60 কিমি/ঘণ্টা বেগে যায়। সম্পূর্ণ যাত্রায় গড় বেগ কত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 18 km/hr / 18 কিমি/ঘণ্টা</div>
+          <div class="opt-box" contenteditable="true">(B) 20 km/hr / 20 কিমি/ঘণ্টা</div>
+          <div class="opt-box" contenteditable="true">(C) 24 km/hr / 24 কিমি/ঘণ্টা</div>
+          <div class="opt-box" contenteditable="true">(D) 30 km/hr / 30 কিমি/ঘণ্টা</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide51">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.50</span></div>
+        <p class="q-en" contenteditable="true">A sum of money invested at compound interest amounts to ₹ 4,624 in 2 years and to ₹ 4,913 in 3 years. The rate of interest per annum is</p>
+        <p class="q-bn" contenteditable="true">চক্রবৃদ্ধি সুদে বিনিয়োগ করা কিছু টাকা 2 বছরে 4,624 টাকা এবং 3 বছরে 4,913 টাকা হয়। বার্ষিক সুদের হার কত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 6%</div>
+          <div class="opt-box" contenteditable="true">(B) 6.25%</div>
+          <div class="opt-box" contenteditable="true">(C) 6.5%</div>
+          <div class="opt-box" contenteditable="true">(D) 7%</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide52">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.51</span></div>
+        <p class="q-en" contenteditable="true">The sum of the ages of five children born at intervals of 3 years each is 50 years. The age of the youngest child is</p>
+        <p class="q-bn" contenteditable="true">3 বছর অন্তর জন্মানো পাঁচটি শিশুর বয়সের সমষ্টি 50 বছর। কনিষ্ঠতম শিশুর বয়স কত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 4 years / 4 বছর</div>
+          <div class="opt-box" contenteditable="true">(B) 5 years / 5 বছর</div>
+          <div class="opt-box" contenteditable="true">(C) 6 years / 6 বছর</div>
+          <div class="opt-box" contenteditable="true">(D) 8 years / 8 বছর</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide53">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.52</span></div>
+        <p class="q-en" contenteditable="true">Two circles of radii 8 cm and 3 cm have their centres 13 cm apart. The length of a direct common tangent is</p>
+        <p class="q-bn" contenteditable="true">8 সেমি ও 3 সেমি ব্যাসার্ধের দুটি বৃত্তের কেন্দ্রদ্বয়ের দূরত্ব 13 সেমি। সরল সাধারণ স্পর্শকের দৈর্ঘ্য কত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 5 cm / 5 সেমি</div>
+          <div class="opt-box" contenteditable="true">(B) 10 cm / 10 সেমি</div>
+          <div class="opt-box" contenteditable="true">(C) 12 cm / 12 সেমি</div>
+          <div class="opt-box" contenteditable="true">(D) <math><msqrt><mn>194</mn></msqrt></math> cm / <math><msqrt><mn>194</mn></msqrt></math> সেমি</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide54">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.53</span></div>
+        <p class="q-en" contenteditable="true">A trader marks his goods 40% above the cost price and allows two successive discounts of 10% each. His profit per cent is</p>
+        <p class="q-bn" contenteditable="true">এক ব্যবসায়ী ক্রয়মূল্যের 40% বেশি দাম ধার্য করে পরপর দুবার 10% করে ছাড় দেন। তাঁর শতকরা লাভ কত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 13.4%</div>
+          <div class="opt-box" contenteditable="true">(B) 15%</div>
+          <div class="opt-box" contenteditable="true">(C) 19%</div>
+          <div class="opt-box" contenteditable="true">(D) 20%</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide55">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.54</span></div>
+        <p class="q-en" contenteditable="true">A, B and C invest capitals in the ratio 2 : 3 : 4 for periods in the ratio 4 : 3 : 2 respectively. Out of a total profit of ₹ 5,000, B&#39;s share is</p>
+        <p class="q-bn" contenteditable="true">A, B ও C যথাক্রমে 2 : 3 : 4 অনুপাতে মূলধন 4 : 3 : 2 অনুপাতের সময়ের জন্য বিনিয়োগ করেন। মোট 5,000 টাকা লাভ হলে B-এর অংশ কত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) ₹ 1,200 / 1,200 টাকা</div>
+          <div class="opt-box" contenteditable="true">(B) ₹ 1,500 / 1,500 টাকা</div>
+          <div class="opt-box" contenteditable="true">(C) ₹ 1,600 / 1,600 টাকা</div>
+          <div class="opt-box" contenteditable="true">(D) ₹ 1,800 / 1,800 টাকা</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide56">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.55</span></div>
+        <p class="q-en" contenteditable="true">How many numbers between 100 and 300 are divisible by 7?</p>
+        <p class="q-bn" contenteditable="true">100 ও 300-এর মধ্যে কতগুলি সংখ্যা 7 দ্বারা বিভাজ্য?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 27</div>
+          <div class="opt-box" contenteditable="true">(B) 28</div>
+          <div class="opt-box" contenteditable="true">(C) 29</div>
+          <div class="opt-box" contenteditable="true">(D) 30</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide57">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.56</span></div>
+        <p class="q-en" contenteditable="true">The length of the longest rod that can be placed in a room 12 m long, 9 m broad and 8 m high is</p>
+        <p class="q-bn" contenteditable="true">12 মি. দীর্ঘ, 9 মি. প্রস্থ ও 8 মি. উচ্চ একটি ঘরে সবচেয়ে লম্বা কত দৈর্ঘ্যের দণ্ড রাখা যাবে?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 15 m / 15 মি.</div>
+          <div class="opt-box" contenteditable="true">(B) 16 m / 16 মি.</div>
+          <div class="opt-box" contenteditable="true">(C) 17 m / 17 মি.</div>
+          <div class="opt-box" contenteditable="true">(D) 29 m / 29 মি.</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide58">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.57</span></div>
+        <p class="q-en" contenteditable="true">₹ 6,000 is lent in two parts, one at 8% and the other at 10% simple interest per annum. If the total annual interest is ₹ 560, the part lent at 10% is</p>
+        <p class="q-bn" contenteditable="true">6,000 টাকা দুই ভাগে ধার দেওয়া হল — এক ভাগ বার্ষিক 8% ও অন্য ভাগ 10% সরল সুদে। মোট বার্ষিক সুদ 560 টাকা হলে 10% হারে দেওয়া অংশ কত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) ₹ 2,000 / 2,000 টাকা</div>
+          <div class="opt-box" contenteditable="true">(B) ₹ 2,400 / 2,400 টাকা</div>
+          <div class="opt-box" contenteditable="true">(C) ₹ 3,600 / 3,600 টাকা</div>
+          <div class="opt-box" contenteditable="true">(D) ₹ 4,000 / 4,000 টাকা</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide59">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.58</span></div>
+        <p class="q-en" contenteditable="true">A is 50% more efficient than B. If B alone can complete a work in 30 days, in how many days can A and B together complete it?</p>
+        <p class="q-bn" contenteditable="true">A, B-এর চেয়ে 50% বেশি দক্ষ। B একা একটি কাজ 30 দিনে শেষ করলে A ও B একসঙ্গে কত দিনে শেষ করবে?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 10 days / 10 দিন</div>
+          <div class="opt-box" contenteditable="true">(B) 12 days / 12 দিন</div>
+          <div class="opt-box" contenteditable="true">(C) 15 days / 15 দিন</div>
+          <div class="opt-box" contenteditable="true">(D) 25 days / 25 দিন</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide60">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.59</span></div>
+        <p class="q-en" contenteditable="true">If <math><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>7</mn></math> and <math><mi>x</mi><mi>y</mi><mo>=</mo><mn>12</mn></math>, then the value of <math><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup></math> is</p>
+        <p class="q-bn" contenteditable="true"><math><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>7</mn></math> এবং <math><mi>x</mi><mi>y</mi><mo>=</mo><mn>12</mn></math> হলে <math><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup></math>-এর মান কত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 13</div>
+          <div class="opt-box" contenteditable="true">(B) 19</div>
+          <div class="opt-box" contenteditable="true">(C) 24</div>
+          <div class="opt-box" contenteditable="true">(D) 25</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide61">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION B: ARITHMETIC / গণিত</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Solution / সমাধানের জায়গা</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.60</span></div>
+        <p class="q-en" contenteditable="true">The simple interest on a sum for 4 years at 5% per annum is ₹ 1,200 less than the sum itself. The sum is</p>
+        <p class="q-bn" contenteditable="true">বার্ষিক 5% হারে 4 বছরে কোনো মূলধনের সরল সুদ মূলধনের চেয়ে 1,200 টাকা কম। মূলধন কত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) ₹ 1,200 / 1,200 টাকা</div>
+          <div class="opt-box" contenteditable="true">(B) ₹ 1,440 / 1,440 টাকা</div>
+          <div class="opt-box" contenteditable="true">(C) ₹ 1,500 / 1,500 টাকা</div>
+          <div class="opt-box" contenteditable="true">(D) ₹ 1,600 / 1,600 টাকা</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide62">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.61</span></div>
+        <p class="q-en" contenteditable="true">The &#39;Chhau&#39; dance of West Bengal (UNESCO Heritage, 2010) is mainly associated with which district?</p>
+        <p class="q-bn" contenteditable="true">পশ্চিমবঙ্গের &#39;ছৌ&#39; নাচ (UNESCO ঐতিহ্য, ২০১০) প্রধানত কোন জেলার সাথে যুক্ত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Bankura (বাঁকুড়া)</div>
+          <div class="opt-box" contenteditable="true">(B) Birbhum (বীরভূম)</div>
+          <div class="opt-box" contenteditable="true">(C) Purulia (পুরুলিয়া)</div>
+          <div class="opt-box" contenteditable="true">(D) Paschim Medinipur (পশ্চিম মেদিনীপুর)</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide63">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.62</span></div>
+        <p class="q-en" contenteditable="true">&#39;Atmiya Sabha&#39; was founded in 1815 by:</p>
+        <p class="q-bn" contenteditable="true">১৮১৫ সালে &#39;আত্মীয় সভা&#39; কে প্রতিষ্ঠা করেন?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Keshab Chandra Sen</div>
+          <div class="opt-box" contenteditable="true">(B) H. L. V. Derozio</div>
+          <div class="opt-box" contenteditable="true">(C) Debendranath Tagore</div>
+          <div class="opt-box" contenteditable="true">(D) Raja Rammohan Roy (রাজা রামমোহন রায়)</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide64">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.63</span></div>
+        <p class="q-en" contenteditable="true">Chemically, &#39;Plaster of Paris&#39; is:</p>
+        <p class="q-bn" contenteditable="true">রাসায়নিকভাবে &#39;প্লাস্টার অফ প্যারিস&#39; কী?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Calcium carbonate</div>
+          <div class="opt-box" contenteditable="true">(B) Calcium oxychloride</div>
+          <div class="opt-box" contenteditable="true">(C) Calcium sulphate hemihydrate</div>
+          <div class="opt-box" contenteditable="true">(D) Calcium sulphate dihydrate</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide65">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.64</span></div>
+        <p class="q-en" contenteditable="true">The twinkling of stars is due to:</p>
+        <p class="q-bn" contenteditable="true">নক্ষত্রের মিটমিট করার কারণ কী?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Atmospheric refraction (বায়ুমণ্ডলীয় প্রতিসরণ)</div>
+          <div class="opt-box" contenteditable="true">(B) Diffraction of light</div>
+          <div class="opt-box" contenteditable="true">(C) Total internal reflection</div>
+          <div class="opt-box" contenteditable="true">(D) Reflection of light</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide66">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.65</span></div>
+        <p class="q-en" contenteditable="true">The play &#39;Nil Darpan&#39; (1860) depicting indigo planters&#39; oppression was written by:</p>
+        <p class="q-bn" contenteditable="true">নীলকরদের অত্যাচার নিয়ে লেখা &#39;নীলদর্পণ&#39; (১৮৬০) নাটকটির রচয়িতা কে?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Bankim Chandra</div>
+          <div class="opt-box" contenteditable="true">(B) Michael Madhusudan</div>
+          <div class="opt-box" contenteditable="true">(C) Dinabandhu Mitra (দীনবন্ধু মিত্র)</div>
+          <div class="opt-box" contenteditable="true">(D) Girish Chandra Ghosh</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide67">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.66</span></div>
+        <p class="q-en" contenteditable="true">Fundamental Duties in the Indian Constitution were borrowed from:</p>
+        <p class="q-bn" contenteditable="true">ভারতীয় সংবিধানে মৌলিক কর্তব্য কোন দেশ থেকে নেওয়া হয়েছে?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) USA (আমেরিকা)</div>
+          <div class="opt-box" contenteditable="true">(B) UK (যুক্তরাজ্য)</div>
+          <div class="opt-box" contenteditable="true">(C) Former USSR (সোভিয়েত ইউনিয়ন)</div>
+          <div class="opt-box" contenteditable="true">(D) Ireland (আয়ারল্যান্ড)</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide68">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.67</span></div>
+        <p class="q-en" contenteditable="true">NITI Aayog came into existence on:</p>
+        <p class="q-bn" contenteditable="true">নীতি আয়োগ (NITI Aayog) কবে গঠিত হয়?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 15 Aug 2014</div>
+          <div class="opt-box" contenteditable="true">(B) 1 Jan 2015</div>
+          <div class="opt-box" contenteditable="true">(C) 26 Jan 2015</div>
+          <div class="opt-box" contenteditable="true">(D) 1 Apr 2015</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide69">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.68</span></div>
+        <p class="q-en" contenteditable="true">Permanent Settlement of Bengal (1793) was introduced by:</p>
+        <p class="q-bn" contenteditable="true">বাংলায় চিরস্থায়ী বন্দোবস্ত (১৭৯৩) কে প্রবর্তন করেন?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Lord Wellesley</div>
+          <div class="opt-box" contenteditable="true">(B) Lord Cornwallis (লর্ড কর্নওয়ালিস)</div>
+          <div class="opt-box" contenteditable="true">(C) Warren Hastings</div>
+          <div class="opt-box" contenteditable="true">(D) Sir John Shore</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide70">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.69</span></div>
+        <p class="q-en" contenteditable="true">The &#39;Anushilan Samiti&#39; of Calcutta was founded in 1902 by:</p>
+        <p class="q-bn" contenteditable="true">১৯০২ সালে কলকাতায় &#39;অনুশীলন সমিতি&#39; কে প্রতিষ্ঠা করেন?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Pulin Behari Das</div>
+          <div class="opt-box" contenteditable="true">(B) Pramathanath Mitra (প্রমথনাথ মিত্র)</div>
+          <div class="opt-box" contenteditable="true">(C) Jatindranath Mukherjee</div>
+          <div class="opt-box" contenteditable="true">(D) Barindra Kumar Ghosh</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide71">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.70</span></div>
+        <p class="q-en" contenteditable="true">Which vitamin is synthesised by bacteria in the human large intestine?</p>
+        <p class="q-bn" contenteditable="true">মানুষের বৃহদন্ত্রে ব্যাকটেরিয়া দ্বারা কোন ভিটামিন সংশ্লেষিত হয়?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Vitamin A</div>
+          <div class="opt-box" contenteditable="true">(B) Vitamin C</div>
+          <div class="opt-box" contenteditable="true">(C) Vitamin D</div>
+          <div class="opt-box" contenteditable="true">(D) Vitamin K</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide72">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.71</span></div>
+        <p class="q-en" contenteditable="true">The Partition of Bengal announced by Lord Curzon came into effect on:</p>
+        <p class="q-bn" contenteditable="true">লর্ড কার্জন ঘোষিত বঙ্গভঙ্গ কবে কার্যকর হয়েছিল?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 19 Jul 1905</div>
+          <div class="opt-box" contenteditable="true">(B) 7 Aug 1905</div>
+          <div class="opt-box" contenteditable="true">(C) 16 Oct 1905</div>
+          <div class="opt-box" contenteditable="true">(D) 12 Dec 1911</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide73">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.72</span></div>
+        <p class="q-en" contenteditable="true">The SI unit of magnetic flux is:</p>
+        <p class="q-bn" contenteditable="true">চৌম্বক ফ্লাক্সের SI একক কী?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Gauss (গাউস)</div>
+          <div class="opt-box" contenteditable="true">(B) Henry (হেনরি)</div>
+          <div class="opt-box" contenteditable="true">(C) Weber (ওয়েবার)</div>
+          <div class="opt-box" contenteditable="true">(D) Tesla (টেসলা)</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide74">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.73</span></div>
+        <p class="q-en" contenteditable="true">How many total medals did India win at the Paris Olympics 2024?</p>
+        <p class="q-bn" contenteditable="true">প্যারিস অলিম্পিক ২০২৪-এ ভারত মোট কয়টি পদক জিতেছে?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 5</div>
+          <div class="opt-box" contenteditable="true">(B) 6</div>
+          <div class="opt-box" contenteditable="true">(C) 7</div>
+          <div class="opt-box" contenteditable="true">(D) 8</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide75">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.74</span></div>
+        <p class="q-en" contenteditable="true">The Bhopal Gas Tragedy (1984) was caused by the leakage of:</p>
+        <p class="q-bn" contenteditable="true">১৯৮৪ সালের ভোপাল গ্যাস দুর্ঘটনার জন্য কোন গ্যাস দায়ী ছিল?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Sulphur dioxide</div>
+          <div class="opt-box" contenteditable="true">(B) Methyl isocyanate (MIC)</div>
+          <div class="opt-box" contenteditable="true">(C) Hydrogen cyanide</div>
+          <div class="opt-box" contenteditable="true">(D) Phosgene</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide76">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.75</span></div>
+        <p class="q-en" contenteditable="true">The &#39;Prayag Prashasti&#39; of Samudragupta was composed by:</p>
+        <p class="q-bn" contenteditable="true">সমুদ্রগুপ্তের &#39;প্রয়াগ প্রশস্তি&#39; কে রচনা করেছিলেন?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Kalidasa</div>
+          <div class="opt-box" contenteditable="true">(B) Banabhatta</div>
+          <div class="opt-box" contenteditable="true">(C) Harisena (হরিষেণ)</div>
+          <div class="opt-box" contenteditable="true">(D) Ravikirti</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide77">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.76</span></div>
+        <p class="q-en" contenteditable="true">The highest peak of West Bengal is:</p>
+        <p class="q-bn" contenteditable="true">পশ্চিমবঙ্গের সর্বোচ্চ শৃঙ্গ কোনটি?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Rishila</div>
+          <div class="opt-box" contenteditable="true">(B) Tiger Hill</div>
+          <div class="opt-box" contenteditable="true">(C) Phalut</div>
+          <div class="opt-box" contenteditable="true">(D) Sandakphu (সান্দাকফু)</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide78">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.77</span></div>
+        <p class="q-en" contenteditable="true">The &#39;pacemaker&#39; of the human heart is the:</p>
+        <p class="q-bn" contenteditable="true">মানব হৃৎপিণ্ডের &#39;পেসমেকার&#39; কাকে বলা হয়?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Sino-atrial (SA) node</div>
+          <div class="opt-box" contenteditable="true">(B) Bundle of His</div>
+          <div class="opt-box" contenteditable="true">(C) Purkinje fibres</div>
+          <div class="opt-box" contenteditable="true">(D) AV node</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide79">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.78</span></div>
+        <p class="q-en" contenteditable="true">India won the ICC Champions Trophy 2025 by defeating which team?</p>
+        <p class="q-bn" contenteditable="true">কোন দলকে হারিয়ে ভারত আইসিসি চ্যাম্পিয়ন্স ট্রফি ২০২৫ জিতেছে?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Australia</div>
+          <div class="opt-box" contenteditable="true">(B) South Africa</div>
+          <div class="opt-box" contenteditable="true">(C) Pakistan</div>
+          <div class="opt-box" contenteditable="true">(D) New Zealand (নিউজিল্যান্ড)</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide80">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.79</span></div>
+        <p class="q-en" contenteditable="true">The Nobel Peace Prize 2024 was awarded to:</p>
+        <p class="q-bn" contenteditable="true">২০২৪ সালে নোবেল শান্তি পুরস্কার কে/কোন সংস্থা পেয়েছে?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Nihon Hidankyo (নিহন হিদানকিও)</div>
+          <div class="opt-box" contenteditable="true">(B) Narges Mohammadi</div>
+          <div class="opt-box" contenteditable="true">(C) UNRWA</div>
+          <div class="opt-box" contenteditable="true">(D) WFP</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide81">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.80</span></div>
+        <p class="q-en" contenteditable="true">The Tropic of Cancer does NOT pass through which state?</p>
+        <p class="q-bn" contenteditable="true">কর্কটক্রান্তি রেখা নিচের কোন রাজ্যের ওপর দিয়ে যায়নি?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Odisha (ওড়িশা)</div>
+          <div class="opt-box" contenteditable="true">(B) Tripura (ত্রিপুরা)</div>
+          <div class="opt-box" contenteditable="true">(C) Mizoram (মিজোরাম)</div>
+          <div class="opt-box" contenteditable="true">(D) Jharkhand (ঝাড়খণ্ড)</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide82">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.81</span></div>
+        <p class="q-en" contenteditable="true">The river Teesta originates from:</p>
+        <p class="q-bn" contenteditable="true">তিস্তা নদীর উৎপত্তিস্থল কোথায়?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Pindari Glacier</div>
+          <div class="opt-box" contenteditable="true">(B) Lake Manasarovar</div>
+          <div class="opt-box" contenteditable="true">(C) Cholamu Lake (চোলামু হ্রদ)</div>
+          <div class="opt-box" contenteditable="true">(D) Gangotri Glacier</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide83">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.82</span></div>
+        <p class="q-en" contenteditable="true">73rd Constitutional Amendment Act (1992) inserted which Part?</p>
+        <p class="q-bn" contenteditable="true">৭৩তম সংবিধান সংশোধনী আইন (১৯৯২) সংবিধানে কোন অংশ যুক্ত করে?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Part VIII</div>
+          <div class="opt-box" contenteditable="true">(B) Part IX (পঞ্চায়েতি রাজ)</div>
+          <div class="opt-box" contenteditable="true">(C) Part IX-A</div>
+          <div class="opt-box" contenteditable="true">(D) Part X</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide84">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.83</span></div>
+        <p class="q-en" contenteditable="true">Which blood group is known as the &#39;universal recipient&#39;?</p>
+        <p class="q-bn" contenteditable="true">কোন রক্তের গ্রুপকে &#39;সর্বজনীন গ্রহীতা&#39; বলা হয়?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) AB positive</div>
+          <div class="opt-box" contenteditable="true">(B) A positive</div>
+          <div class="opt-box" contenteditable="true">(C) O positive</div>
+          <div class="opt-box" contenteditable="true">(D) O negative</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide85">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.84</span></div>
+        <p class="q-en" contenteditable="true">Dr. B. R. Ambedkar called which Article the &#39;heart and soul of the Constitution&#39;?</p>
+        <p class="q-bn" contenteditable="true">ড. বি. আর. আম্বেদকর কোন ধারাকে &#39;সংবিধানের হৃদয় ও আত্মা&#39; বলেছেন?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Article 19</div>
+          <div class="opt-box" contenteditable="true">(B) Article 21</div>
+          <div class="opt-box" contenteditable="true">(C) Article 32</div>
+          <div class="opt-box" contenteditable="true">(D) Article 226</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide86">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.85</span></div>
+        <p class="q-en" contenteditable="true">Who presided over the first session of the Indian National Congress (1885)?</p>
+        <p class="q-bn" contenteditable="true">ভারতীয় জাতীয় কংগ্রেসের প্রথম অধিবেশনে (১৮৮৫) কে সভাপতিত্ব করেন?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Dadabhai Naoroji</div>
+          <div class="opt-box" contenteditable="true">(B) W. C. Bonnerjee (উমেশচন্দ্র ব্যানার্জি)</div>
+          <div class="opt-box" contenteditable="true">(C) Surendranath Banerjee</div>
+          <div class="opt-box" contenteditable="true">(D) A. O. Hume</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide87">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.86</span></div>
+        <p class="q-en" contenteditable="true">Who is NOT appointed by the President of India?</p>
+        <p class="q-bn" contenteditable="true">নিচের কাকে ভারতের রাষ্ট্রপতি নিয়োগ করেন না?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Attorney General</div>
+          <div class="opt-box" contenteditable="true">(B) Chief Election Commissioner</div>
+          <div class="opt-box" contenteditable="true">(C) Vice-President (উপরাষ্ট্রপতি)</div>
+          <div class="opt-box" contenteditable="true">(D) CAG</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide88">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.87</span></div>
+        <p class="q-en" contenteditable="true">Which river flows through a rift valley?</p>
+        <p class="q-bn" contenteditable="true">কোন নদী গ্রস্ত উপত্যকার (rift valley) মধ্য দিয়ে প্রবাহিত হয়?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Godavari</div>
+          <div class="opt-box" contenteditable="true">(B) Narmada (নর্মদা)</div>
+          <div class="opt-box" contenteditable="true">(C) Mahanadi</div>
+          <div class="opt-box" contenteditable="true">(D) Krishna</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide89">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.88</span></div>
+        <p class="q-en" contenteditable="true">GST in India was introduced through which Constitutional Amendment Act?</p>
+        <p class="q-bn" contenteditable="true">ভারতে GST কোন সংবিধান সংশোধনী আইনের মাধ্যমে চালু হয়?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 100th</div>
+          <div class="opt-box" contenteditable="true">(B) 101st</div>
+          <div class="opt-box" contenteditable="true">(C) 102nd</div>
+          <div class="opt-box" contenteditable="true">(D) 103rd</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide90">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.89</span></div>
+        <p class="q-en" contenteditable="true">Buxa Tiger Reserve is located in which district of West Bengal?</p>
+        <p class="q-bn" contenteditable="true">বক্সা ব্যাঘ্র প্রকল্প পশ্চিমবঙ্গের কোন জেলায় অবস্থিত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Cooch Behar (কোচবিহার)</div>
+          <div class="opt-box" contenteditable="true">(B) Darjeeling (দার্জিলিং)</div>
+          <div class="opt-box" contenteditable="true">(C) Jalpaiguri (জলপাইগুড়ি)</div>
+          <div class="opt-box" contenteditable="true">(D) Alipurduar (আলিপুরদুয়ার)</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide91">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.90</span></div>
+        <p class="q-en" contenteditable="true">Under Article 85, the maximum gap between two Parliament sessions cannot exceed:</p>
+        <p class="q-bn" contenteditable="true">৮৫ নং ধারা অনুযায়ী সংসদের দুটি অধিবেশনের মধ্যে সর্বোচ্চ ব্যবধান কত হতে পারে?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 3 months (৩ মাস)</div>
+          <div class="opt-box" contenteditable="true">(B) 4 months (৪ মাস)</div>
+          <div class="opt-box" contenteditable="true">(C) 6 months (৬ মাস)</div>
+          <div class="opt-box" contenteditable="true">(D) 9 months (৯ মাস)</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide92">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.91</span></div>
+        <p class="q-en" contenteditable="true">D. Gukesh became the youngest World Chess Champion in Dec 2024 by defeating:</p>
+        <p class="q-bn" contenteditable="true">২০২৪ সালের ডিসেম্বরে কাকে হারিয়ে ডি. গুকেশ সর্বকনিষ্ঠ বিশ্ব দাবা চ্যাম্পিয়ন হন?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Ding Liren (ডিং লিরেন)</div>
+          <div class="opt-box" contenteditable="true">(B) Magnus Carlsen</div>
+          <div class="opt-box" contenteditable="true">(C) Fabiano Caruana</div>
+          <div class="opt-box" contenteditable="true">(D) Ian Nepomniachtchi</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide93">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.92</span></div>
+        <p class="q-en" contenteditable="true">Who was the Chief Guest at India&#39;s 76th Republic Day (2025)?</p>
+        <p class="q-bn" contenteditable="true">ভারতের ৭৬তম প্রজাতন্ত্র দিবসে (২০২৫) প্রধান অতিথি কে ছিলেন?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Abdel Fattah el-Sisi</div>
+          <div class="opt-box" contenteditable="true">(B) Prabowo Subianto (প্রাবোও সুবিয়ান্তো)</div>
+          <div class="opt-box" contenteditable="true">(C) Emmanuel Macron</div>
+          <div class="opt-box" contenteditable="true">(D) Joko Widodo</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide94">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.93</span></div>
+        <p class="q-en" contenteditable="true">Who took charge as the 26th Governor of the Reserve Bank of India in Dec 2024?</p>
+        <p class="q-bn" contenteditable="true">২০২৪ সালের ডিসেম্বরে RBI-এর ২৬তম গভর্নর হিসেবে কে দায়িত্ব নেন?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Urjit Patel</div>
+          <div class="opt-box" contenteditable="true">(B) Sanjay Malhotra (সঞ্জয় মালহোত্রা)</div>
+          <div class="opt-box" contenteditable="true">(C) Shaktikanta Das</div>
+          <div class="opt-box" contenteditable="true">(D) Michael Patra</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide95">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.94</span></div>
+        <p class="q-en" contenteditable="true">The Nobel Prize in Literature 2024 was awarded to:</p>
+        <p class="q-bn" contenteditable="true">২০২৪ সালে সাহিত্যে নোবেল পুরস্কার কে পেয়েছেন?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Han Kang (হান কাং)</div>
+          <div class="opt-box" contenteditable="true">(B) Haruki Murakami</div>
+          <div class="opt-box" contenteditable="true">(C) Annie Ernaux</div>
+          <div class="opt-box" contenteditable="true">(D) Jon Fosse</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide96">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.95</span></div>
+        <p class="q-en" contenteditable="true">How many medals did India win at the Paris Paralympics 2024?</p>
+        <p class="q-bn" contenteditable="true">প্যারিস প্যারালিম্পিক ২০২৪-এ ভারত মোট কয়টি পদক জিতেছে?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) 19</div>
+          <div class="opt-box" contenteditable="true">(B) 24</div>
+          <div class="opt-box" contenteditable="true">(C) 29</div>
+          <div class="opt-box" contenteditable="true">(D) 31</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide97">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.96</span></div>
+        <p class="q-en" contenteditable="true">Who was the first Chief Minister of West Bengal after Independence?</p>
+        <p class="q-bn" contenteditable="true">স্বাধীনতার পর পশ্চিমবঙ্গের প্রথম মুখ্যমন্ত্রী কে ছিলেন?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Ajoy Mukherjee</div>
+          <div class="opt-box" contenteditable="true">(B) Siddhartha Shankar Ray</div>
+          <div class="opt-box" contenteditable="true">(C) Bidhan Chandra Roy</div>
+          <div class="opt-box" contenteditable="true">(D) Prafulla Chandra Ghosh (প্রফুল্ল চন্দ্র ঘোষ)</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide98">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.97</span></div>
+        <p class="q-en" contenteditable="true">Jaldapara National Park in West Bengal is especially famous for:</p>
+        <p class="q-bn" contenteditable="true">পশ্চিমবঙ্গের জলদাপাড়া জাতীয় উদ্যান বিশেষত কিসের জন্য বিখ্যাত?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) One-horned rhinoceros (একশৃঙ্গ গণ্ডার)</div>
+          <div class="opt-box" contenteditable="true">(B) Asiatic lion</div>
+          <div class="opt-box" contenteditable="true">(C) Red panda</div>
+          <div class="opt-box" contenteditable="true">(D) Royal Bengal Tiger</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide99">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.98</span></div>
+        <p class="q-en" contenteditable="true">Which Harappan site had a dockyard?</p>
+        <p class="q-bn" contenteditable="true">কোন হরপ্পা কেন্দ্রে ডকইয়ার্ড (বন্দর) ছিল?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Kalibangan</div>
+          <div class="opt-box" contenteditable="true">(B) Rakhigarhi</div>
+          <div class="opt-box" contenteditable="true">(C) Banawali</div>
+          <div class="opt-box" contenteditable="true">(D) Lothal (লোথাল)</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide100">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.99</span></div>
+        <p class="q-en" contenteditable="true">Which committee recommended the three-tier Panchayati Raj system in 1957?</p>
+        <p class="q-bn" contenteditable="true">১৯৫৭ সালে কোন কমিটি ত্রিস্তরীয় পঞ্চায়েতি রাজ ব্যবস্থার সুপারিশ করে?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) Ashok Mehta</div>
+          <div class="opt-box" contenteditable="true">(B) L. M. Singhvi</div>
+          <div class="opt-box" contenteditable="true">(C) G. V. K. Rao</div>
+          <div class="opt-box" contenteditable="true">(D) Balwant Rai Mehta (বলবন্ত রাই মেহতা)</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div><div class="slide-container" id="slide101">
+    <div class="header-bar"><div class="brand-logo"><span class="brand-badge">D</span><span contenteditable="true">DYUTI INSTITUTE</span></div><p class="section-tag" contenteditable="true">SECTION C: GK, GS &amp; CURRENT AFFAIRS</p></div>
+    <div class="main-split">
+      <div class="left-blank"><p contenteditable="true" style="font-size:14px; color:rgba(255,255,255,0.35);">Space for Explanation / Notes</p></div>
+      <div class="right-content">
+        <div class="q-header"><span class="q-num" contenteditable="true">Q.100</span></div>
+        <p class="q-en" contenteditable="true">At present, the &#39;Right to Property&#39; in India is:</p>
+        <p class="q-bn" contenteditable="true">বর্তমানে ভারতে &#39;সম্পত্তির অধিকার&#39; কী ধরনের অধিকার?</p>
+        <div class="options-grid">
+          <div class="opt-box" contenteditable="true">(A) a Directive Principle</div>
+          <div class="opt-box" contenteditable="true">(B) a Fundamental Right (Art 31)</div>
+          <div class="opt-box" contenteditable="true">(C) a legal right (আইনি অধিকার - Art 300A)</div>
+          <div class="opt-box" contenteditable="true">(D) a Fundamental Duty</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"><span contenteditable="true">DYUTI INSTITUTE</span><span contenteditable="true"><i class="fa-solid fa-phone"></i> For Admission: 8116392458 / 6295045206</span></div>
+  </div></div></div><script>/**
+ * Fetches an image blob using a method that attempts to bypass CORS issues
+ * by adding 'alr=yes' to the URL and following redirects.
+ * @param {string} urlString
+ * @return {!Promise<!Blob>}
+ */
+async function fetchFifeImageBlobUsingAlr(urlString) {
+  if (urlString.startsWith('blob:') || urlString.startsWith('data:')) {
+    throw new Error('Input URL is already a blob or data URL.');
+  }
+  let url = new URL(urlString, window.location.href);
+  url.searchParams.set('alr', 'yes');
+  for (let i = 0; i < 5; i++) {
+    const response = await fetch(url.toString(), {credentials: 'include'});
+    if (!response.ok) {
+      throw new Error(`Fetch received not OK response: ${response.status}`);
+    }
+    if (!response.headers.get('content-type')?.startsWith('text/plain')) {
+      const blob = await response.blob();
+      if (blob.size > 0 && blob.type.startsWith('image/')) {
+        return blob;
+      }
+      throw new Error('Fetched blob is not a valid image.');
+    }
+    url = new URL(await response.text());
+  }
+  throw new Error('Exceeded maximum number of redirects.');
+}
+
+/**
+ * Updates image sources using ALR.
+ * @return {!Promise<void>}
+ */
+async function updateImageSourcesUsingAlr() {
+  // Use Promise.all to handle all updates concurrently for better performance.
+  await Promise.all(
+      Array.from(document.querySelectorAll('img'), async (img) => {
+        // Only proceed if the img tag has a valid 'src' attribute with a
+        // googleusercontent URL.
+        if (img.src && img.src.includes('googleusercontent')) {
+          try {
+            const blob = await fetchFifeImageBlobUsingAlr(img.src);
+            // Create a new URL from the Blob and set it as the image's source.
+            img.src = URL.createObjectURL(blob);
+          } catch (error) {
+            // Do nothing.
+          }
+        }
+      }));
+}
+
+/**
+ * Updates background images using ALR.
+ * @return {!Promise<void>}
+ */
+async function updateBackgroundImagesUsingAlr() {
+  // Find all elements with a googleusercontent background image.
+  const elementsToProcess =
+      document.querySelectorAll('[style*="googleusercontent"]');
+  const urlRegex = /url\((['"]?)(https?:\/\/.*?googleusercontent.*?)\1\)/;
+
+  await Promise.all(Array.from(elementsToProcess, async (element) => {
+    const backgroundImage = element.style.backgroundImage;
+    const match = backgroundImage.match(urlRegex);
+
+    if (match && match[2]) {
+      const originalUrl = match[2];
+      try {
+        const blob = await fetchFifeImageBlobUsingAlr(originalUrl);
+        const blobUrl = URL.createObjectURL(blob);
+
+        // Directly update the element's style property.
+        element.style.backgroundImage =
+            backgroundImage.replace(originalUrl, blobUrl);
+      } catch (error) {
+        // Do nothing.
+      }
+    }
+  }));
+}
+
+// --- SLIDESHOW LOGIC ---
+/**
+ * Initializes the slideshow UI logic.
+ */
+function initializeSlideshowUi() {
+  const slides = document.querySelectorAll('.slide-container');
+  const prevButton = document.getElementById('prev-slide');
+  const nextButton = document.getElementById('next-slide');
+  const slideCounter = document.getElementById('slide-counter');
+  let currentSlide = 0;
+
+  function updateUi() {
+    slides.forEach((slide, index) => {
+      slide.classList.toggle('active', index === currentSlide);
+    });
+    prevButton.disabled = currentSlide === 0;
+    nextButton.disabled = currentSlide === slides.length - 1;
+    slideCounter.textContent = slideCounter.dataset.format === 'compact'
+        ? `${currentSlide + 1} of ${slides.length}`
+        : `Slide ${currentSlide + 1} of ${slides.length}`;
+  }
+
+  function showNextSlide() {
+    if (currentSlide < slides.length - 1) {
+      currentSlide++;
+      updateUi();
+    }
+  }
+
+  function showPrevSlide() {
+    if (currentSlide > 0) {
+      currentSlide--;
+      updateUi();
+    }
+  }
+
+  nextButton.addEventListener('click', showNextSlide);
+  prevButton.addEventListener('click', showPrevSlide);
+  document.addEventListener('keydown', (e) => {
+    // Don't intercept arrow keys when the user is editing text.
+    const el = e.target;
+    if (el.isContentEditable || el.tagName === 'INPUT' ||
+        el.tagName === 'TEXTAREA') {
+      return;
+    }
+    if (e.key === 'ArrowRight') {
+      showNextSlide();
+    } else if (e.key === 'ArrowLeft') {
+      showPrevSlide();
+    }
+  });
+
+  const themeToggleBtn = document.getElementById('theme-toggle');
+  const darkIcon = document.getElementById('theme-toggle-dark-icon');
+  const lightIcon = document.getElementById('theme-toggle-light-icon');
+  const htmlEl = document.documentElement;
+
+  function setTheme(isDark) {
+    htmlEl.classList.toggle('dark', isDark);
+    darkIcon.classList.toggle('hidden', isDark);
+    lightIcon.classList.toggle('hidden', !isDark);
+    localStorage.setItem('color-theme', isDark ? 'dark' : 'light');
+  }
+  const isDarkMode = localStorage.getItem('color-theme') === 'dark' ||
+      (!('color-theme' in localStorage) &&
+       window.matchMedia('(prefers-color-scheme: dark)').matches);
+  setTheme(isDarkMode);
+  themeToggleBtn.addEventListener(
+      'click', () => setTheme(!htmlEl.classList.contains('dark')));
+
+  function updateScale() {
+    const baseWidth = 1280;
+    const baseHeight = 720;
+    const slideshowWrapper = document.getElementById('slideshow-wrapper');
+    const slideshowHolder = document.getElementById('slideshow-holder');
+
+    // Subtract padding to get the actual content area dimensions.
+    const holderStyle = getComputedStyle(slideshowHolder);
+    const paddingX = parseFloat(holderStyle.paddingLeft) +
+        parseFloat(holderStyle.paddingRight);
+    const paddingY = parseFloat(holderStyle.paddingTop) +
+        parseFloat(holderStyle.paddingBottom);
+    const availableWidth = slideshowHolder.clientWidth - paddingX;
+    const availableHeight = slideshowHolder.clientHeight - paddingY;
+
+    // Calculate the scale ratio based on both width and height.
+    const scaleX = availableWidth / baseWidth;
+    const scaleY = availableHeight / baseHeight;
+
+    // Use the smaller of the two ratios to ensure it fits.
+    const finalScale = Math.min(scaleX, scaleY);
+
+    // CSS zoom scales both visual appearance and layout box size,
+    // unlike transform:scale() which only affects visual rendering.
+    slideshowWrapper.style.zoom = finalScale;
+  }
+
+  updateUi();
+  updateScale();
+  window.addEventListener('resize', updateScale);
+}
+
+document.addEventListener('DOMContentLoaded', async function() {
+  await Promise.all(
+      [updateImageSourcesUsingAlr(), updateBackgroundImagesUsingAlr()]);
+  initializeSlideshowUi();
+});
+</script></body></html>
